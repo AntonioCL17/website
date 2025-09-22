@@ -1,0 +1,98 @@
+/* Reset básico y base responsiva */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #e0f7fa, #fffde7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Tarjeta con efecto vidrio */
+.card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+}
+
+/* Botón amarillo con efecto hover */
+button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  border: none;
+  background-color: #fdd835;
+  color: #333;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+  font-size: 1rem;
+}
+
+button:hover {
+  background-color: #fbc02d;
+}
+
+/* Oculta elementos completamente */
+.oculto {
+  display: none;
+}
+
+/* Mensaje principal con transición suave */
+#mensaje {
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  margin-top: 1rem;
+}
+
+#mensaje.visible {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* Mensaje extra con estilo emocional */
+#mensajeExtra {
+  font-size: 1.1rem;
+  color: #d81b60;
+  margin-top: 1rem;
+  transition: opacity 0.5s ease;
+}
+
+/* Imagen extra con estilo visual */
+#imagenExtra {
+  max-width: 100%;
+  margin-top: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: opacity 0.5s ease;
+}
+
+/* Diseño responsive adicional */
+@media (max-width: 600px) {
+  .card {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  button {
+    font-size: 1rem;
+  }
+}

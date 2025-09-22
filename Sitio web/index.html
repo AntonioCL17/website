@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi primer sitio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Hola Jaz</h1>
+    <button onclick="accionDelBoton()" id="boton">Haz clic</button>
+
+    <p id="mensaje" class="oculto">Gracias por estar siempre a mi lado, toma para ti 🌻</p>
+    <p id="mensajeExtra" class="oculto">Y esto también 💫</p>
+    <img src="cats.webp" alt="Primera sorpresa" id="imagenExtra" class="oculto">
+  </div>
+
+  <script>
+    let clics = 0;
+
+    function accionDelBoton() {
+      const mensaje = document.getElementById("mensaje");
+      const mensajeExtra = document.getElementById("mensajeExtra");
+      const imagenExtra = document.getElementById("imagenExtra");
+      const boton = document.getElementById("boton");
+
+      if (clics === 0) {
+        mensaje.classList.remove("oculto");
+        mensaje.classList.add("visible");
+        boton.innerText = "Toca";
+      } else if (clics === 1) {
+        window.location.href = "sorpresa.html";
+      } else if (clics === 2) {
+        mensajeExtra.classList.remove("oculto");
+        mensajeExtra.classList.add("visible");
+        imagenExtra.classList.remove("oculto");
+        imagenExtra.classList.add("visible");
+        boton.innerText = "¡Gracias por estar en mi vida!";
+      }
+
+      clics++;
+    }
+  </script>
+</body>
+</html>

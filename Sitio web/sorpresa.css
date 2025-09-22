@@ -1,0 +1,72 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+}
+
+/* Fondo emocional y centrado */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #ffe0f0, #fffde7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+}
+
+/* Tarjeta final con efecto vidrio */
+.contenedor {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  max-width: 500px;
+  width: 90%;
+}
+
+/* Título emocional */
+h1 {
+  font-size: 2rem;
+  color: #d81b60;
+  margin-bottom: 1rem;
+}
+
+/* Mensaje final */
+p {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+/* Imagen final con transición suave */
+.imagen {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-bottom: 1.5rem;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  opacity: 1;
+  visibility: visible;
+  transform: scale(1);
+}
+
+/* Botón de regreso con efecto cálido */
+.volver {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #fdd835;
+  color: #333;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.volver:hover {
+  background-color: #fbc02d;
+  transform: scale(1.05);
+}
